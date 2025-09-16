@@ -28,19 +28,19 @@ SRE & Reliability: Observability, monitoring, error handling, async programming
 
 📂 Featured Projects
 🔒 Vulnerability Report Automation
-
+https://github.com/NilooNil/vuln-report-automation
 
 Automates fetching scan data, filters by severity, and generates CSV/HTML reports.
 BT relevance: Directly tied to vulnerability scanning & compliance.
 
 🌐 Python API Microservice
-
+https://github.com/NilooNil/api-microservice
 
 REST API with health, version, and deduplication endpoints.
 BT relevance: Shows ability to build reliable, tested services.
 
 🛡 Config Compliance Checker
-
+https://github.com/NilooNil/config-compliance-checker
 
 Validates server configs against baseline policies (YAML), producing clear pass/fail outputs.
 BT relevance: Demonstrates compliance automation in line with BT’s needs.
@@ -48,13 +48,13 @@ BT relevance: Demonstrates compliance automation in line with BT’s needs.
 📊 More Projects
 
 Log Parser & Observability
-
+https://github.com/NilooNil/log-parser-observability
 CI/CD Demo
-
+https://github.com/NilooNil/ci-cd-demo
 JavaScript Async Demo
-
+https://github.com/NilooNil/js-async-demo
 🎯 Next Step
 
 I’m looking forward to contributing to secure, reliable, and innovative systems at scale.
 
-📫 Let’s connect → LinkedIn
+📫 Let’s connect → [LinkedIn](https://www.linkedin.com/in/niloofar-badihi/)
